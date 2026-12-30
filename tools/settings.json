@@ -1,0 +1,36 @@
+{
+  "login": "Felipe-Aristizabal",
+  "skip": ["Felipe-Aristizabal/Felipe-Aristizabal"],
+  "alsoWorkedOn": [
+    { "name": "PabloH5/Thermo-Racing" },
+    { "name": "GalWorld/PlopPOOM", "branch": "Develop" }
+  ],
+  "tools": [
+    { "name": "Unity", "file": "ProjectSettings/ProjectVersion.txt" },
+    { "name": "C#", "languages": ["C#"] },
+    { "name": "Python", "languages": ["Python", "Jupyter Notebook"] },
+    { "name": "Unity Inference Engine", "mentions": "com\\.unity\\.ai\\.inference" },
+    { "name": "TensorFlow", "mentions": "\\btensorflow\\b" },
+    { "name": "PyTorch", "mentions": "\\btorch\\b" },
+    { "name": "Netcode for GameObjects", "mentions": "com\\.unity\\.netcode\\.gameobjects" },
+    { "name": "VR with SteamVR", "mentions": "com\\.valvesoftware\\.unity\\.openvr" },
+    { "name": "TypeScript", "languages": ["TypeScript"] }
+  ],
+  "links": [
+    { "label": "Portfolio", "icon": "portfolio" },
+    { "label": "LinkedIn", "icon": "linkedin" },
+    { "label": "Email", "icon": "gmail" },
+    { "label": "itch.io", "icon": "itchdotio" },
+    { "label": "YouTube", "icon": "youtube" }
+  ],
+  "buttons": [
+    { "file": "teaser", "label": "Teaser by Rudy", "icon": "youtube" },
+    { "file": "steam-demo", "label": "Free demo on Steam", "icon": "steam" },
+    { "file": "google-play", "label": "Google Play", "icon": "googleplay" },
+    { "file": "code", "label": "Code", "icon": "github" },
+    { "file": "code-and-study", "label": "Code and study", "icon": "github" },
+    { "file": "springer", "label": "Springer chapter", "icon": "paper" },
+    { "file": "android", "label": "Android download", "icon": "itchdotio" },
+    { "file": "windows", "label": "Windows download", "icon": "download" }
+  ]
+}
