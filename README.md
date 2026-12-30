@@ -1,148 +1,19 @@
-[![Linkedin profile](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/felipearistizabal/)
-[![Github profile](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Felipe-Aristizabal)
-[![Youtube profile](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UCxQtnTYQUHEnwW6L_bGOyMA)
-[![Itch.io profile](https://img.shields.io/badge/Itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)](https://felipe-aristizabal.itch.io)
+<p><picture><source media="(max-width: 1011px)" srcset="img/top-phone.webp"><img src="img/top.webp" width="100%" align="top" alt="I build what you do in games. Felipe Aristizábal, gameplay programmer. Now on Bou's Revenge 2 at Struck Knight Games."></picture><a href="https://felipe-aristizabal.github.io/work/bous-revenge-2/"><picture><source media="(max-width: 1011px)" srcset="img/bous-revenge-2-phone.webp"><img src="img/bous-revenge-2.webp" width="100%" align="top" alt="Throw. Bou's Revenge 2: weapons, controls and objectives"></picture></a><a href="https://felipe-aristizabal.github.io/work/coralium/"><picture><source media="(max-width: 1011px)" srcset="img/coralium-phone.webp"><img src="img/coralium.webp" width="100%" align="top" alt="Dive. Coralium: abilities of a baby coral"></picture></a><a href="https://felipe-aristizabal.github.io/work/thermo-racing/"><picture><source media="(max-width: 1011px)" srcset="img/thermo-racing-phone.webp"><img src="img/thermo-racing.webp" width="100%" align="top" alt="Race. Thermo Racing: online karts that teach physics"></picture></a><a href="https://felipe-aristizabal.github.io/work/poseknight/"><picture><source media="(max-width: 1011px)" srcset="img/poseknight-phone.webp"><img src="img/poseknight.webp" width="100%" align="top" alt="Strike. PoseKnight: your arms are the controller"></picture></a><a href="https://felipe-aristizabal.github.io/work/solitaire/"><picture><source media="(max-width: 1011px)" srcset="img/solitaire-phone.webp"><img src="img/solitaire.webp" width="100%" align="top" alt="Undo. Solitaire: four card games on Google Play"></picture></a></p>
 
-[![Header](img/Header.png)](https://github.com/Felipe-Aristizabal)
+[Portfolio](https://felipe-aristizabal.github.io) · [LinkedIn](https://www.linkedin.com/in/felipearistizabal/) · [Email](mailto:faristizabal00@gmail.com) · [itch.io](https://felipe-aristizabal.itch.io)
 
-<p align="right">
-  <img src="https://komarev.com/ghpvc/?username=Felipe-Aristizabal&color=1D1C3B&style=for-the-badge" alt="profile view count"/>
-</p>
+**Bou's Revenge 2** · I have been a gameplay programmer at Struck Knight Games since July 2026. It is a first-person stealth horror game in Unity 6, and I build its weapons, interaction, controls and objectives. The first game has more than 5 million downloads on [Google Play](https://play.google.com/store/apps/details?id=com.Rudy.BousRevange); I did not work on that one.
 
-## Technologies 🛠️
+**Coralium** · A 2.5D underwater platformer by Tamarillo Games, in Unity 6. As a volunteer, from February to June 2026, I built echolocation, diving and level mechanics. It is not out yet, but Steam has a [free demo](https://store.steampowered.com/app/2896770/Coralium/).
 
-[![Unity](https://img.shields.io/badge/Unity-100000?style=for-the-badge&logo=unity&logoColor=white)](#)
-[![Unreal](https://img.shields.io/badge/Unreal-0E1128?style=for-the-badge&logo=unrealengine&logoColor=white)](#)
-[![VR](https://img.shields.io/badge/VR-007ACC?style=for-the-badge&logo=virtual-reality&logoColor=white)](#)
-[![AR](https://img.shields.io/badge/AR-007ACC?style=for-the-badge&logo=augmented-reality&logoColor=white)](#)
-[![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)](#)
-[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](#)
-[![Tensorflow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)](#)
-[![Git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white)](#)
-[![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)](#)
-[![Trello](https://img.shields.io/badge/Trello-0052CC?style=for-the-badge&logo=trello&logoColor=white)](#)
-[![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)](#)
+**Thermo Racing** · Online kart races that teach thermodynamics, made at university by a team of five. I built the online mode: lobbies, connections and one shared countdown. The game became a peer-reviewed [Springer chapter](https://doi.org/10.1007/978-3-031-91328-0_23) that I co-wrote. [Code](https://github.com/PabloH5/Thermo-Racing)
 
-<div align="center">
+**PoseKnight** · Swing an arm and the knight strikes. A webcam watches, three small neural networks understand, and a study compares six ways to train one of them. Made with AI agents that I direct. [Code and study](https://github.com/Felipe-Aristizabal/PoseKnight) · [Windows download](https://github.com/Felipe-Aristizabal/PoseKnight/releases/latest)
 
-  <table border=0 cellspacing="0" cellpadding="0">
-    <tr>
-      <td>
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Felipe-Aristizabal&layout=compact&theme=radical" alt="Top Languages"/>
-      </td>
-      <td>
-        <img src="https://github-readme-streak-stats.herokuapp.com/?user=Felipe-Aristizabal&theme=radical&hide_border=true" alt="GitHub Stats"/>
-      </td>
-    </tr>
-  </table>
+**Solitaire: A Simple One** · Klondike, FreeCell, Spider and TriPeaks in one Android app that works offline. Made with AI agents that I direct, and art by a designer. [Google Play](https://play.google.com/store/apps/details?id=com.purpleshellinteractive.solitaire)
 
-</div>
+**More games** · [The Data Codex Heist](https://felipe-aristizabal.github.io/work/data-codex-heist/), about data science, built alone at HEIG-VD in Switzerland · [PlopPOOM](https://galworld-games.itch.io/ploppoom), a bubble fight for two · [RL Platformer](https://felipe-aristizabal.itch.io/reinforcement-learning-platformer), a race against trained AI · [Sentir](https://galworld-games.itch.io/sentir), 2nd of 139 for Identity in the LAGS Game Jam 2025
 
-## About Me 🚀
-I’m **Felipe Aristizábal**, a software & game developer and co-founder at **GalWorld Games**.  
-I build playful, culturally-rooted and education-driven experiences using **Unity (C#)** or **Unreal (C++)**, and I prototype AI features with **Python** (CV, classic ML, lightweight on-device inference).
+I work with Unity 6, C#, Unreal Engine 5, C++ and Python. I am a multimedia engineer with a postgraduate specialization in artificial intelligence. I speak Spanish, English (B2) and Italian (B1).
 
-## My Interests ✨
-- **Game Development:** Crafting engaging video games and experimenting with innovative gameplay mechanics.
-- **Machine Learning & Deep Learning:** Exploring advanced algorithms and neural networks to create intelligent systems.
-- **Artificial Intelligence in Games:** Utilizing reinforcement learning to create adaptive and intelligent game behaviors.
-
-## Projects 🛠️
-### 💥 Plop POOM
-
-<p align="center">
-  <img src="img/Plop Poom/Plop POOM 1.png" width="30%"/>
-  <img src="img/Plop Poom/Team.png" width="30%"/>
-</p>
-
-<div align="right">
-
-[![GitHub](https://img.shields.io/badge/Repo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GalWorld/PlopPOOM)
-[![Itch.io](https://img.shields.io/badge/Play-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)](https://galworld-games.itch.io/ploppoom)
-[![SOFA 2025](https://img.shields.io/badge/Showcased%20at-SOFA%202025-8A2BE2?style=for-the-badge&logoColor=white)](#)
-
-</div>
-
-<details open>
-  <summary><b>Multiplayer arena shooter</b> — Unity 6 + Netcode, pooling, power-ups · <i>Showcased at SOFA 2025 (Bogotá)</i></summary>
-
-  <br>
-
-  **Framework highlights**
-  - Scalable session flow (public/private rooms, passworded lobbies)
-  - Object pooling for bullets, VFX, pickups
-  - Deterministic hit logic + authoritative state with **Netcode for GameObjects**
-  - Modular **power-ups** & weapon variants (easy to extend with ScriptableObjects)
-
-  **Tech:** Unity 6 · C# · Netcode for GameObjects · ScriptableObjects
-  **Role:** Networked gameplay, pooling, session/lobby flow, power-up system
-</details>
-
----
-
-### 🌍 Afrokids
-
-<p align="center">
-  <img src="img/AfroKids/Team.jpeg" width="31%"/>
-  <img src="img/AfroKids/Galworld.jpeg" width="31%"/>
-</p>
-
-<div align="right">
-
-[![Showcase](https://img.shields.io/badge/Showcased%20at-Petronio%20Álvarez-orange?style=for-the-badge&logo=unity&logoColor=white)](#)
-
-</div>
-
-<details>
-  <summary><b>Etno-educational game</b> — Music, math, glossary & environmental awareness · <i>Showcased at Petronio Álvarez Festival 2025</i></summary>
-
-  <br>
-
-  **Game highlights**
-  - Designed for children **7–11 years old**
-  - Minigames teaching **math, music, Afro glossary, environment**
-  - Accessible design + cultural references
-  - Gamified learning with rewards & progress tracking
-
-  **Tech:** Unity · C# · ScriptableObjects  
-  **Role:** Game design, development, cultural content integration
-</details>
-
----
-
-### 🔥 ThermoRacing
-<p align="center">
-  <img src="img/ThermoRacing/Team.jpg" width="30%"/>
-  <img src="img/ThermoRacing/ThermoRacing 1.jpg" width="50%"/>
-</p>
-
-<div align="right">
-
-[![GitHub](https://img.shields.io/badge/Repo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PabloH5/Thermo-Racing)
-[![Paper](https://img.shields.io/badge/Springer%20Paper-0D6EFD?style=for-the-badge&logo=readthedocs&logoColor=white)](https://link.springer.com/chapter/10.1007/978-3-031-91328-0_23)
-
-</div>
-
-<details>
-  <summary><b>Gamified learning system</b> — Thermodynamics laws via racing & minigames · <i>Published in Springer LNCS (2025)</i></summary>
-
-  <br>
-
-  **System highlights**
-  - Minigames teaching **First & Second Law of Thermodynamics**
-  - Competitive **Go-Kart racing** with embedded quizzes
-  - Multiplayer support for student engagement
-  - Customizable vehicles unlocked via progress
-
-  **Methodology**
-  - Pre-production with **Genesis / Creative / Responsible / Assurance / Agility / Specification Routes**
-  - Iterative design with stakeholder feedback
-
-  **Tech:** Unity · C#
-  **Role:** Development, educational design, system integration
-</details>
-
-
-## Collaborate with Me 🤝
-I'm on a quest to merge AI with multimedia to not just play games but to create rich, dynamic experiences. If you're interested in 
-pushing the boundaries of technology and creativity, I'd love to hear from you!
+<sub>AI tools also helped with code and graphics in Thermo Racing and with code in RL Platformer. Pictures: Coralium by Tamarillo Games, from its Steam page. Bou's Revenge 2 title by RUDY, from the teaser of August 2024, made before I joined.</sub>
